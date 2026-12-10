@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogKu</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">BlogKu</a>
+        <button class="tombol-hamburger" aria-label="Buka menu">&#9776</button>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="tulis.html">Tulis</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Catatan Belajar Front End</h1>
+            <p>Tulisan singkat tentang HTML, CSS, Javascript, dan React.</p>
+        </section>
+
+        <section id="daftar-post" class="grid-post">
+            <article class="kartu">
+                <span class="badge">CSS</span>
+                <h2><a href="post.html">Belajar Flexbox dari Nol</a></h2>
+                <p class="info"><time datetime="2026-12-01">1 Desemebr 2026</time> - 1 menit baca</p>
+                <p> Flexbox membantu kita menyusun elemen dalam satu baris atau satu kolom tanpa ribet.</p>
+                <a href="post.html" class="baca">Baca selengkapnya</a>
+            </article>
+
+            <article class="kartu">
+                <span class="badge">Javascript</span>
+                <h2><a href="post.html">Apa itu DOM?</a></h2>
+                <p class="info"><time datetime="2026-11-28">28 November 2026</time> - 1 menit baca </p>
+                <p>DOM adalah cara browser melihat halaman HTML sebagai pohon objek yang bisa diubah.</p>
+                <a href="post.html" class="baca">Baca selengkapnya</a>
+            </article>
+
+            <article class="kartu">
+                <span class="badge">Karier</span>
+                <h2><a href="post.html">Persiapan Magang Front End</a></h2>
+                <p class="info"><time datetime="2026-11-25">25 November 2026</time> - 1 menit baca</p>
+                <p>Lima hal yang aku siapkan sebelum magang: Git, portofolio, dan cara bertanya.</p>
+                <a href="post.html" class="baca">Baca selengkapnya</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 BlogKu. Dibuat sambil belajar.</p>
+    </footer>
+
+    <script src="js/menu.js"></script>
+</body>
+</html>

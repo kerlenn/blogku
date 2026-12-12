@@ -26,31 +26,16 @@
             <p>Tulisan singkat tentang HTML, CSS, Javascript, dan React.</p>
         </section>
 
-        <section id="daftar-post" class="grid-post">
-            <article class="kartu">
-                <span class="badge">CSS</span>
-                <h2><a href="post.html">Belajar Flexbox dari Nol</a></h2>
-                <p class="info"><time datetime="2026-12-01">1 Desemebr 2026</time> - 1 menit baca</p>
-                <p> Flexbox membantu kita menyusun elemen dalam satu baris atau satu kolom tanpa ribet.</p>
-                <a href="post.html" class="baca">Baca selengkapnya</a>
-            </article>
-
-            <article class="kartu">
-                <span class="badge">Javascript</span>
-                <h2><a href="post.html">Apa itu DOM?</a></h2>
-                <p class="info"><time datetime="2026-11-28">28 November 2026</time> - 1 menit baca </p>
-                <p>DOM adalah cara browser melihat halaman HTML sebagai pohon objek yang bisa diubah.</p>
-                <a href="post.html" class="baca">Baca selengkapnya</a>
-            </article>
-
-            <article class="kartu">
-                <span class="badge">Karier</span>
-                <h2><a href="post.html">Persiapan Magang Front End</a></h2>
-                <p class="info"><time datetime="2026-11-25">25 November 2026</time> - 1 menit baca</p>
-                <p>Lima hal yang aku siapkan sebelum magang: Git, portofolio, dan cara bertanya.</p>
-                <a href="post.html" class="baca">Baca selengkapnya</a>
-            </article>
+        <section class="alat">
+            <input type="search" id="cari" placeholder="Cari tulisan..." aria-label="Cari tulisan" />
+            <div id="filter" class="filter"></div>
+            <div>
+                <button type="button" id="tombol-impor" class="tombol-kecil">Impor contoh tulisan</button>
+                <span id="status-impor" class="info"></span>
+            </div>
         </section>
+
+        <section id="daftar-post" class="grid-post"></section>
     </main>
 
     <footer class="footer">
@@ -59,5 +44,6 @@
 
     <script src="js/menu.js"></script>
     <script src="js/tema.js"></script>
+    <script type="module" src="js/beranda.js"></script>
 </body>
 </html>

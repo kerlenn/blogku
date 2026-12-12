@@ -21,11 +21,12 @@
     </header>
 
     <main class="container">
-        <form id="form-tulis" class="form-tulis">
+        <form id="form-tulis" class="form-tulis" novalidate>
             <h1>Tulis Post Baru</h1>
 
             <label for="title">Judul</label>
             <input type="text" id="author" name="author" required />
+            <small id="jumlah-karakter" class="info">0/100</small>
 
             <label for="category">Kategori</label>
             <select id="category" name="category" required>
@@ -40,7 +41,8 @@
             <label for="content">Isi tulisan</label>
             <textarea id="content" name="content" rows="10" required minlength="20"></textarea>
 
-            <button type="submit" class="tombol">Terbitkan</button>
+            <ul id="daftar-error" class="pesan-error"></ul>
+            <button type="submit" id="tombol-terbit" class="tombol">Terbitkan</button>
         </form>
     </main>
 
@@ -50,5 +52,6 @@
 
     <script src="js/menu.js"></script>
     <script src="js/tema.js"></script>
+    <script type="module" src="js/tulis.js"></script>
 </body>
 </html>

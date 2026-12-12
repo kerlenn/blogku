@@ -40,6 +40,11 @@ export function searchPosts(posts, keyword) {
     );
 }
 
+export function filterByCategory(posts, category) {
+    if (category === "Semua") return posts;
+    return posts.filter((post) => post.category === category);
+}
+
 export function getCategoryColor(category) {
     switch (category) {
         case "HTML":

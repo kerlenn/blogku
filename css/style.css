@@ -304,3 +304,75 @@ th {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+/* 11. tambahan jumat: pencarian, filter, pesan, mode gelap */
+.alat {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.alat input {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid var(--garis);
+    border-radius: 8px;
+    background-color: var(--kartu);
+    color: var(--teks);
+}
+
+.filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.filter button {
+    padding: 0.4rem 1rem;
+    border: 1px solid var(--garis);
+    border-radius: 999px;
+    background-attachment: var(--kartu);
+    color: var(--teks);
+    cursor: pointer;
+}
+
+.filter button.aktif {
+    background-color: var(--utama);
+    border-color: var(--utama);
+    color: #ffffff;
+}
+
+.pesan-error {
+    color: #dc2626;
+    list-style: none;
+}
+
+.tombol-hapus {
+    background-color: #dc2626;
+}
+
+.tombol-kecil {
+    padding: 0.4rem 1rem;
+    font-size: 0.875rem;
+    border: 1px solid var(--garis);
+    border-radius: 8px;
+    background-color: var(--kartu);
+    color: var(--teks);
+    cursor: pointer;
+}
+
+.tombol:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+body.dark {
+    --bg: #111827;
+    --kartu: #1f2937;
+    --teks: #f3f4f6;
+    --teks-pudar: #9ca3af;
+    --garis: #374151;
+    --utama: #60a5fa;
+}
